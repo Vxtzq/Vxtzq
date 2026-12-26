@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="219" viewBox="0 0 400 195" fill="none" role="img" aria-labelledby="title desc">
+<title id="title">Notable contributions</title>
+<desc id="desc">peva3/Crowd-v1.5 (3 stars): 1 PR merged · Nov 2026</desc>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #1f2328; }
+  .label { font-size: 14px; }
+  .value { font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .small { font-size: 12px; }
+  .col { font-size: 11px; fill: #818b98; letter-spacing: 0.04em; }
+  .secondary { fill: #59636e; }
+  .muted { fill: #818b98; }
+  .icon { fill: #59636e; }
+  .fade { animation: fade 0.45s ease-out both; }
+  .grow { transform-box: fill-box; transform-origin: left center; animation: grow 0.9s cubic-bezier(.2,.7,.2,1) 0.15s both; }
+  .ring { animation: ring 1.2s cubic-bezier(.2,.7,.2,1) 0.2s both; }
+  .pop { transform-box: fill-box; transform-origin: center; animation: pop 0.4s ease-out 0.5s both; }
+  @keyframes fade { from { opacity: 0; transform: translateY(4px); } }
+  @keyframes grow { from { transform: scaleX(0); } }
+  @keyframes pop { from { opacity: 0; transform: scale(0.6); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="399" height="194" rx="6" fill="none" stroke="none"/>
+<text x="20" y="28" class="col">NOTABLE CONTRIBUTIONS</text><clipPath id="rows"><rect x="0" y="40" width="400" height="138"/></clipPath><g clip-path="url(#rows)"><g>
+<g transform="translate(20 44)"><g class="fade" style="animation-delay: 200ms"><clipPath id="av0"><circle cx="15" cy="15" r="15"/></clipPath><image href="data:image/jpeg;base64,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" width="30" height="30" clip-path="url(#av0)"/><circle cx="15" cy="15" r="14.5" stroke="#d1d9e0" fill="none"/><text x="42" y="13" class="label"><tspan class="secondary">peva3/</tspan><tspan style="font-weight: 600;">Crowd-v1.5</tspan></text><text x="42" y="30" class="small muted">1 PR merged · Nov 2026</text><g class="icon" transform="translate(333.28 8) scale(0.875)"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"></path></g><text x="360" y="20" class="small secondary" style="font-weight: 600;" text-anchor="end">3</text></g></g>
+</g></g>
+</svg>
